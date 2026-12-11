@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vagas Vazias
 
-## Getting Started
+Landing page da ação extensionista "Vagas Vazias", do curso de Psicologia, de conscientização contra a violência à mulher.
 
-First, run the development server:
+## Sobre
+
+O projeto usa a imagem de cadeiras vazias para lembrar as mulheres cujas histórias foram interrompidas pela violência. O site informa com dados sobre feminicídio no Brasil, explica o ciclo da violência e reúne os canais de denúncia e a rede de apoio em Palmas/TO, para incentivar a denúncia e o acolhimento.
+
+## Funcionalidades
+
+- Abertura com a proposta do projeto e atalhos para "pedir ajuda" e "entender o ciclo"
+- Seção Sobre a ação extensionista
+- Dados sobre feminicídio com contadores animados ao entrar na tela
+- Explicação do ciclo da violência (aumento da tensão, ato de violência, lua de mel)
+- Canais de ajuda com ligação direta pelo celular (180, 190, 153)
+- Rede de apoio em Palmas/TO (DEAM, Casa da Mulher Brasileira, CRAS/CREAS)
+- Menu fixo com navegação por seções, responsivo
+
+## Tecnologias
+
+- Next.js 16.2 (App Router) e React 19.2
+- TypeScript 5
+- Tailwind CSS 4
+- ESLint 9
+
+## Como rodar
+
+O projeto usa npm.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # build de produção
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Não há variáveis de ambiente.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Estrutura
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/          layout, página única e estilos globais
+components/   menu (navbar) e contador animado (counter)
+public/       imagens do site
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Desenvolvido por [Rafael Diniz](https://www.rafaeldiniz.dev).
